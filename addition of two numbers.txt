@@ -1,0 +1,8 @@
+a = 25
+b = 15
+
+sum = a + b
+
+print("First number:", a)
+print("Second number:", b)
+print("Addition:", sum)

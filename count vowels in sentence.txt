@@ -1,0 +1,11 @@
+
+sentence = input("Enter a sentence: ")
+
+vowels = "aeiou"
+count = 0
+
+for letter in sentence.lower():
+    if letter in vowels:
+        count += 1
+
+print("Total vowels:", count)

@@ -1,0 +1,15 @@
+
+student1 = {
+    "name": "Arun",
+    "age": 19
+}
+
+student2 = {
+    "college": "Engineering College",
+    "course": "CSE"
+}
+
+student1.update(student2)
+
+print("Merged Dictionary:")
+print(student1)
